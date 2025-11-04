@@ -2,3 +2,5 @@
   "name": "price-tracker-agent",
   "version": "1.0.0",
   "type": "module",
+  "description": "Track product prices, store history and trigger target, percentage-dro...",
+  "main": "src/cli.js",
