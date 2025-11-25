@@ -4,3 +4,6 @@
   "type": "module",
   "description": "Track product prices, store history and trigger target, percentage-dro...",
   "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
