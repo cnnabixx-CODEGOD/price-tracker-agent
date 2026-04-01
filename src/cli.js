@@ -3,3 +3,8 @@ import { runCli } from './cli.js';
 const P_NAME = 'price-tracker-agent';
 const P_SHORT = 'price tracker agent';
 const P_DESC = 'Track product prices, store history and trigger target, percentage-drop and back-in-stock alerts';
+
+export async function runCli(args) {
+  const program = args[0];
+  switch (program) {
+    case '--help':
