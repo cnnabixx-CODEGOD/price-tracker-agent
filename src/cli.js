@@ -18,3 +18,6 @@ export async function runCli(args) {
     case 'version':
       console.log(P_NAME + ' 1.0.0
 (c) 2026 'cnnabixx-CODEGOD' - MIT License');
+      process.exit(0);
+    default:
+      console.error('Unknown command:', program || 'CLI');
