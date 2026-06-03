@@ -21,3 +21,10 @@ export async function runCli(args) {
       process.exit(0);
     default:
       console.error('Unknown command:', program || 'CLI');
+      showHelp();
+      process.exit(1);
+  }
+}
+
+function showHelp() {
+  console.log('Usage: ' + P_NAME + ' <command> [options]
