@@ -28,3 +28,11 @@ export async function runCli(args) {
 
 function showHelp() {
   console.log('Usage: ' + P_NAME + ' <command> [options]
+  // -
+
+' + P_DESC + '
+
+Commands:
+' +
+    '  demo     Show a demo message
+' +
