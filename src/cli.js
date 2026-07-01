@@ -36,3 +36,9 @@ Commands:
 ' +
     '  demo     Show a demo message
 ' +
+    '  version  Print version info
+' +
+    '  --help   Show this help');
+}
+
+function runDemo() {
