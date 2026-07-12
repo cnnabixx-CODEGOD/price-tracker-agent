@@ -42,3 +42,5 @@ Commands:
 }
 
 function runDemo() {
+  console.log(`PriceTrackerAgent. Welcome to price tracker agent! This is a minimal demo. Run npm start for the real CLI.`);
+}
