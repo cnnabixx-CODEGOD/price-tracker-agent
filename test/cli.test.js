@@ -8,3 +8,11 @@ async function main() {
   assert.ok(helpText.includes('--help'), 'Help should contain --help');
   assert.ok(exitCode === 0, 'exit code should be 0 for --help');
 
+  // Test version command would be here.
+  console.log('All basic CLI tests passed.');
+}
+
+main().catch(err => {
+  console.error(err);
+  process.exit(1);
+});
