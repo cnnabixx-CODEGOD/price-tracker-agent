@@ -2,3 +2,7 @@
 
 npm install -y project-name
 
+`npm start` to run the CLI.
+
+`npm test` runs the built‑in tests.
+
