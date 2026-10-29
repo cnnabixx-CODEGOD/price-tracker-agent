@@ -6,3 +6,8 @@ npm install -y project-name
 
 `npm test` runs the built‑in tests.
 
+`npm run demo` shows a placeholder demo message.
+
+## Overview
+
+... project overview placeholder ...
