@@ -11,3 +11,12 @@ npm install -y project-name
 ## Overview
 
 ... project overview placeholder ...
+
+## Installation
+
+npm install -y project-name.
+
+## Usage
+
+```
+project-name --help
