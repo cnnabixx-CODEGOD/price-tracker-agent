@@ -27,3 +27,6 @@ project-name version
 ## Commands
 
 | Command | Description |
+|---------|-------------|
+  // -
+| demo | Show a demo message |
