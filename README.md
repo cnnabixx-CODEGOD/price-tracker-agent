@@ -30,3 +30,8 @@ project-name version
 |---------|-------------|
   // -
 | demo | Show a demo message |
+| version | Print version and license |
+
+## Contributing
+
+Contributions are welcome! See LICENSE for details.
