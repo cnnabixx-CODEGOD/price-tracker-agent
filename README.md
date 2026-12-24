@@ -35,3 +35,7 @@ project-name version
 ## Contributing
 
 Contributions are welcome! See LICENSE for details.
+
+## License
+
+MIT License - Copyright (c) 2026 cnnabixx-CODEGOD
